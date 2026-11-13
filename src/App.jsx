@@ -52,19 +52,29 @@ function App() {
           </div>
         </div>
 
-        <div className="hero-visual" aria-label="Universo visual de KUNTUR">
-          <div className="visual-orbit orbit-one" />
-          <div className="visual-orbit orbit-two" />
+        <div className="hero-visual" aria-label="Logo animado de KUNTUR">
+  
 
-          <span className="visual-index">K—001 / VISIÓN</span>
-          <span className="visual-coordinate">4° 42' N · 74° 04' W</span>
+  <div className="hero-logo-stage">
 
-          <div className="visual-core">
-            <span>K</span>
-          </div>
+  <span className="particle particle-one" />
+  <span className="particle particle-two" />
+  <span className="particle particle-three" />
+  <span className="particle particle-four" />
+  <span className="particle particle-five" />
+  <span className="particle particle-six" />
+  <span className="particle particle-seven" />
+  <span className="particle particle-eight" />
 
-          <p className="visual-caption">MÁS ALLÁ DE LO VISIBLE.</p>
-        </div>
+  <img
+    className="hero-animated-logo"
+    src="/kuntur-logo.png"
+    alt="KUNTUR — Productora Multimedia"
+  />
+</div>
+
+  <p className="visual-caption">MÁS ALLÁ DE LO VISIBLE.</p>
+</div>
 
         <div className="hero-bottom">
           <span>CREATIVIDAD CON PROPÓSITO.</span>
