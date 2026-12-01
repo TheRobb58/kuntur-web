@@ -1523,21 +1523,32 @@ img {
   }
 
   .hero-visual {
-    position: absolute;
-    z-index: 1;
-    width: min(76vw, 340px);
-    min-height: 0;
-    height: auto;
-    right: -4%;
-    bottom: 45px;
-    opacity: 0.55;
-    pointer-events: none;
-  }
+  position: absolute;
+  z-index: 1;
+  width: 100%;
+  max-width: 100%;
+  min-height: 0;
+  height: auto;
+  left: 50%;
+  right: auto;
+  bottom: 45px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transform: translateX(-50%);
+  opacity: 0.55;
+  pointer-events: none;
+}
 
   .hero-logo-stage {
-    width: 100%;
-    max-width: 100%;
-  }
+  position: relative;
+  width: min(76vw, 300px);
+  max-width: 300px;
+  aspect-ratio: 1 / 1;
+  margin: 0 auto;
+  left: auto;
+  transform: none;
+} 
 
   .visual-caption {
     bottom: 0;
@@ -1728,10 +1739,16 @@ img {
   /* Footer */
 
   .footer {
-    align-items: flex-start;
-    flex-direction: column;
-    padding: 30px 6%;
-  }
+  min-height: 120px;
+  padding: 30px 7%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: 14px;
+  border-top: 1px solid var(--line);
+}
 }
 
 /* =========================================
@@ -1784,10 +1801,13 @@ img {
   }
 
   .hero-visual {
-    width: min(80vw, 310px);
-    right: -5%;
-    bottom: 40px;
-  }
+  width: 100%;
+  max-width: 100%;
+  left: 50%;
+  right: auto;
+  bottom: 40px;
+  transform: translateX(-50%);
+}
 
   .hero-bottom {
     font-size: 6px;
@@ -1837,5 +1857,191 @@ textarea:focus-visible {
     animation-duration: 0.01ms !important;
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
+  }
+}
+
+/* =========================================
+   17. AJUSTES DE ALINEACIÓN MÓVIL
+========================================= */
+
+@media (max-width: 760px) {
+
+  /* HERO */
+  .hero-copy {
+    text-align: center;
+  }
+
+  .hero-copy .eyebrow {
+    display: block;
+    text-align: center;
+  }
+
+  .hero-description {
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
+  }
+
+  .hero-actions {
+    justify-content: center;
+  }
+
+  /* SERVICIOS */
+  .section-heading {
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
+  }
+
+  .section-heading > p {
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
+  }
+
+  .services-intro {
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
+  }
+
+  .service-card,
+  .service-card + .service-card {
+    padding: 25px 12px 45px;
+    text-align: center;
+  }
+
+  .service-card p {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .service-arrow {
+    right: 50%;
+    transform: translateX(50%);
+  }
+
+  /* PORTAFOLIO */
+  .projects-section > p:last-child {
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
+  }
+
+  .project-info {
+    justify-content: center;
+    text-align: center;
+  }
+
+  .project-info > div {
+    flex: 1;
+  }
+
+  /* NOSOTROS */
+  .about-label {
+    justify-content: center;
+    text-align: center;
+  }
+
+  .about-content {
+    text-align: center;
+  }
+
+  .about-content h2 {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .about-description p {
+    text-align: center;
+  }
+
+  .about-bottom {
+    align-items: center;
+    text-align: center;
+  }
+
+  .about-bottom span:last-child {
+    text-align: center;
+  }
+
+  /* INSTAGRAM */
+  .instagram-heading {
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
+  }
+
+  .instagram-heading p {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .instagram-tile-three strong {
+    text-align: center;
+  }
+
+  .instagram-link {
+    display: flex;
+    width: fit-content;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  /* CONTACTO */
+  .contact-intro {
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
+  }
+
+  .contact-intro h2 {
+    text-align: center;
+  }
+
+  .contact-intro > p {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .contact-signature {
+    justify-content: center;
+  }
+
+  /* FORMULARIO: conservar etiquetas y campos legibles */
+  .contact-form {
+    text-align: left;
+  }
+
+  /* FOOTER */
+  .footer {
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+  }
+
+  .footer > * {
+    text-align: center;
+  }
+}
+
+/* Ajuste de posición del logo en móvil */
+@media (max-width: 760px) {
+  .hero-visual {
+    bottom: 85px;
+  }
+
+  .hero-logo-stage {
+    width: min(76vw, 300px);
+  }
+}
+
+@media (max-width: 480px) {
+  .hero-visual {
+    bottom: 75px;
+  }
+
+  .hero-logo-stage {
+    width: min(76vw, 300px);
   }
 }

@@ -1523,21 +1523,32 @@ img {
   }
 
   .hero-visual {
-    position: absolute;
-    z-index: 1;
-    width: min(76vw, 340px);
-    min-height: 0;
-    height: auto;
-    right: -4%;
-    bottom: 45px;
-    opacity: 0.55;
-    pointer-events: none;
-  }
+  position: absolute;
+  z-index: 1;
+  width: 100%;
+  max-width: 100%;
+  min-height: 0;
+  height: auto;
+  left: 50%;
+  right: auto;
+  bottom: 45px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transform: translateX(-50%);
+  opacity: 0.55;
+  pointer-events: none;
+}
 
   .hero-logo-stage {
-    width: 100%;
-    max-width: 100%;
-  }
+  position: relative;
+  width: min(76vw, 300px);
+  max-width: 300px;
+  aspect-ratio: 1 / 1;
+  margin: 0;
+  left: 50%;
+  transform: translateX(-50%);
+} 
 
   .visual-caption {
     bottom: 0;
@@ -1784,10 +1795,13 @@ img {
   }
 
   .hero-visual {
-    width: min(80vw, 310px);
-    right: -5%;
-    bottom: 40px;
-  }
+  width: 100%;
+  max-width: 100%;
+  left: 50%;
+  right: auto;
+  bottom: 40px;
+  transform: translateX(-50%);
+}
 
   .hero-bottom {
     font-size: 6px;

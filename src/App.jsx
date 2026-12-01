@@ -456,7 +456,7 @@ function App() {
 
         <a
           className="instagram-link"
-          href="https://www.instagram.com/"
+          href="https://www.instagram.com/kuntur.p.m/"
           target="_blank"
           rel="noreferrer"
         >
