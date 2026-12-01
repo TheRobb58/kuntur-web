@@ -328,7 +328,7 @@ img {
   background: transparent;
   transform-style: preserve-3d;
   backface-visibility: visible;
-  animation: kunturLogoRotation 15s linear infinite;
+  animation: kunturLogoRotation 7s linear infinite;
 }
 
 @keyframes kunturLogoRotation {
@@ -423,6 +423,75 @@ img {
   top: 78%;
   right: 38%;
   animation-delay: 1.5s;
+}
+
+/* Partículas adicionales */
+
+.particle-nine {
+  top: 5%;
+  left: 48%;
+  width: 3px;
+  height: 3px;
+  animation-delay: 0.4s;
+}
+
+.particle-ten {
+  top: 35%;
+  left: 2%;
+  width: 3px;
+  height: 3px;
+  background: var(--bone);
+  animation-delay: 2.2s;
+}
+
+.particle-eleven {
+  top: 55%;
+  right: 2%;
+  width: 5px;
+  height: 5px;
+  animation-delay: 1.4s;
+}
+
+.particle-twelve {
+  bottom: 5%;
+  left: 45%;
+  width: 3px;
+  height: 3px;
+  background: var(--bone);
+  animation-delay: 2.8s;
+}
+
+.particle-thirteen {
+  top: 22%;
+  left: 35%;
+  width: 2px;
+  height: 2px;
+  animation-delay: 3.2s;
+}
+
+.particle-fourteen {
+  bottom: 35%;
+  right: 8%;
+  width: 3px;
+  height: 3px;
+  animation-delay: 0.9s;
+}
+
+.particle-fifteen {
+  top: 82%;
+  left: 12%;
+  width: 4px;
+  height: 4px;
+  background: var(--bone);
+  animation-delay: 1.7s;
+}
+
+.particle-sixteen {
+  top: 8%;
+  right: 18%;
+  width: 3px;
+  height: 3px;
+  animation-delay: 3.5s;
 }
 
 @keyframes particleFloat {
@@ -1089,24 +1158,36 @@ img {
 .instagram-link {
   display: inline-flex;
   align-items: center;
-  gap: 22px;
+  justify-content: center;
+  gap: 24px;
   margin-top: 35px;
-  padding-bottom: 9px;
-  border-bottom: 1px solid var(--orange);
-  color: var(--bone);
-  font-size: 10px;
-  font-weight: 600;
-  letter-spacing: 1.5px;
-  transition: color 0.25s ease;
+  padding: 16px 24px;
+  border: 1px solid var(--orange);
+  border-radius: 2px;
+  background: var(--orange);
+  color: #080808;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.8px;
+  transition: background 0.3s ease, color 0.3s ease,
+    transform 0.3s ease;
 }
 
 .instagram-link span {
-  color: var(--orange);
-  font-size: 18px;
+  color: #080808;
+  font-size: 20px;
+  transition: transform 0.3s ease;
 }
 
 .instagram-link:hover {
+  background: transparent;
   color: var(--orange);
+  transform: translateY(-3px);
+}
+
+.instagram-link:hover span {
+  color: var(--orange);
+  transform: translate(3px, -3px);
 }
 
 /* =========================================
@@ -2044,4 +2125,40 @@ textarea:focus-visible {
   .hero-logo-stage {
     width: min(76vw, 300px);
   }
+}
+
+.nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.nav-instagram {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  color: var(--bone);
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.nav-instagram svg {
+   width: 27px;
+  height: 27px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.7;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.nav-instagram svg circle:last-child {
+  fill: currentColor;
+  stroke: none;
+}
+
+.nav-instagram:hover {
+  color: var(--orange);
+  transform: translateY(-2px);
 }

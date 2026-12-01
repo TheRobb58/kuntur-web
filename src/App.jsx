@@ -19,9 +19,25 @@ function App() {
           <a href="#nosotros">Nosotros</a>
         </nav>
 
-        <a className="nav-cta" href="#contacto">
-          Hablemos <span>↗</span>
-        </a>
+        <div className="nav-actions">
+  <a
+    className="nav-instagram"
+    href="https://www.instagram.com/kuntur.p.m/"
+    target="_blank"
+    rel="noreferrer"
+    aria-label="Instagram de KUNTUR"
+  >
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+      <rect x="3" y="3" width="18" height="18" rx="5" />
+      <circle cx="12" cy="12" r="4" />
+      <circle cx="17.5" cy="6.5" r="1" />
+    </svg>
+  </a>
+
+  <a className="nav-cta" href="#contacto">
+    Hablemos <span>↗</span>
+  </a>
+</div>
       </header>
 
       <section className="hero-section" id="inicio">
@@ -29,12 +45,14 @@ function App() {
           <p className="eyebrow">PRODUCTORA MULTIMEDIA · COLOMBIA</p>
 
           <h1>
-            DIFERENTES
-            <br />
-            PERSPECTIVAS.
-            <br />
-            <span>UNA SOLA VISIÓN.</span>
-          </h1>
+  DIFERENTES
+  <br />
+  PERSPECTIVAS
+  <br />
+  <span className="hero-title-last">
+    UNA SOLA VISIÓN.
+  </span>
+</h1> 
 
           <p className="hero-description">
             Transformamos ideas en experiencias visuales que conectan,
@@ -57,14 +75,22 @@ function App() {
 
   <div className="hero-logo-stage">
 
-  <span className="particle particle-one" />
-  <span className="particle particle-two" />
-  <span className="particle particle-three" />
-  <span className="particle particle-four" />
-  <span className="particle particle-five" />
-  <span className="particle particle-six" />
-  <span className="particle particle-seven" />
-  <span className="particle particle-eight" />
+            <span className="particle particle-one" />
+            <span className="particle particle-two" />
+            <span className="particle particle-three" />
+            <span className="particle particle-four" />
+            <span className="particle particle-five" />
+            <span className="particle particle-six" />
+            <span className="particle particle-seven" />
+            <span className="particle particle-eight" />
+            <span className="particle particle-nine" />
+            <span className="particle particle-ten" />
+            <span className="particle particle-eleven" />
+            <span className="particle particle-twelve" />
+            <span className="particle particle-thirteen" />
+            <span className="particle particle-fourteen" />
+            <span className="particle particle-fifteen" />
+            <span className="particle particle-sixteen" />
 
   <img
     className="hero-animated-logo"
